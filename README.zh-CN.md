@@ -1,6 +1,6 @@
 # 950 Studio
 
-**公测提醒：950 Studio 可能导致 AKAI S950 死机。请在测试前保存当前 Program，编辑过程中也要及时保存。如果 S950 无响应，目前已知的恢复方法是在 S950 本机重启。**
+**公测提醒：950 Studio 可能导致 AKAI S950 死机。测试前请备份 Program 和采样并确认备份可读，测试过程中分阶段保存。如果 S950 无响应，目前已知的恢复方法是在 S950 本机重启。**
 
 [English](README.md) · [提交反馈](https://github.com/ajlina311-lab/950-studio/issues/new/choose) · [版本下载](https://github.com/ajlina311-lab/950-studio/releases) · [Discord](https://discord.gg/AunScWHVu) · [社群](docs/COMMUNITY.md)
 
@@ -9,6 +9,8 @@ S950 Studio 是一款面向 Akai S950 硬件采样器的 Mac 桌面应用。你�
 S950 Studio 基于 OPT 开发的开源浏览器编辑器 S950rx。S950rx 源自 Scott Swift（dxzl）的 S950rs。感谢两位作者的工作。[S950rx](https://github.com/opt-fx/s950rx) · [S950rs](https://github.com/dxzl/akai-s950)
 
 ## 下载
+
+**真机公测版：v1.3.30（Build 45）。** 适用于 macOS 13 或更新版本的 Apple Silicon Mac。[打开公测发布页](https://github.com/ajlina311-lab/950-studio/releases/tag/v1.3.30-beta.1) · [真机测评指南](docs/TEST_GUIDE.md#简体中文)
 
 **S950 Studio v1.3.21 正式版（Build 36）** 适用于运行 macOS 13 或更新版本的 Apple Silicon Mac。[下载应用 ZIP](https://github.com/ajlina311-lab/950-studio/releases/download/v1.3.21/S950-Studio-v1.3.21-macos-arm64.app.zip)。应用采用 ad-hoc 签名，未经 Apple 公证。[正式版发布页](https://github.com/ajlina311-lab/950-studio/releases/tag/v1.3.21) 提供源码 ZIP、`SHA256SUMS.txt` 和已知限制说明。
 
@@ -22,7 +24,7 @@ S950 Studio 基于 OPT 开发的开源浏览器编辑器 S950rx。S950rx 源自 
 - **改进建议**：说明想完成的真实任务，以及怎样能更方便。
 - **使用测评**：记录哪些操作顺利、在哪里卡住，以及最希望优先改善的地方。
 
-具体填写方式见[反馈说明](CONTRIBUTING.md)。测试版发布后，可以参照[首次试用指引](docs/TEST_GUIDE.md)完成几个简短任务。
+具体填写方式见[反馈说明](CONTRIBUTING.md)。参加当前公测时，请参照[真机测评指南](docs/TEST_GUIDE.md#简体中文)并使用其中的反馈模板。
 
 ## 社群
 

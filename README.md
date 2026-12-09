@@ -1,6 +1,6 @@
 # 950 Studio
 
-**Public beta warning: 950 Studio may cause your AKAI S950 to freeze. Save your Program before testing and regularly as you edit. If the S950 stops responding, the only recovery method we currently know is to restart the sampler itself.**
+**Public beta warning: 950 Studio may cause your AKAI S950 to freeze. Back up your Programs and their samples before testing, verify that the backup can be read, and save at checkpoints. If the S950 stops responding, the only recovery method we currently know is to restart the sampler itself.**
 
 [中文说明](README.zh-CN.md) · [Report an issue](https://github.com/ajlina311-lab/950-studio/issues/new/choose) · [Releases](https://github.com/ajlina311-lab/950-studio/releases) · [Discord](https://discord.gg/AunScWHVu) · [Community](docs/COMMUNITY.md)
 
@@ -10,7 +10,9 @@ S950 Studio builds on S950rx, OPT’s open-source browser editor, which grew out
 
 ## Download
 
-**S950 Studio v1.3.21 (Build 36)** runs on Apple Silicon Macs with macOS 13 or later. [Download the app ZIP](https://github.com/ajlina311-lab/950-studio/releases/download/v1.3.21/S950-Studio-v1.3.21-macos-arm64.app.zip). The app is ad-hoc signed and has not been notarized by Apple. The [release page](https://github.com/ajlina311-lab/950-studio/releases/tag/v1.3.21) includes the source ZIP, `SHA256SUMS.txt`, and known limitations.
+**Public beta for hardware testing: v1.3.30 (Build 45).** Apple Silicon Mac with macOS 13 or later. [Open the beta release](https://github.com/ajlina311-lab/950-studio/releases/tag/v1.3.30-beta.1) · [Hardware testing guide](docs/TEST_GUIDE.md#english)
+
+**Stable release: S950 Studio v1.3.21 (Build 36)** runs on Apple Silicon Macs with macOS 13 or later. [Download the app ZIP](https://github.com/ajlina311-lab/950-studio/releases/download/v1.3.21/S950-Studio-v1.3.21-macos-arm64.app.zip). The app is ad-hoc signed and has not been notarized by Apple. The [release page](https://github.com/ajlina311-lab/950-studio/releases/tag/v1.3.21) includes the source ZIP, `SHA256SUMS.txt`, and known limitations.
 
 [English User Guide](https://github.com/ajlina311-lab/950-studio/releases/download/v1.3.21/S950-Studio-User-Guide.en.html) · [中文使用手册](https://github.com/ajlina311-lab/950-studio/releases/download/v1.3.21/S950-Studio-User-Guide.zh-CN.html)
 
@@ -22,7 +24,7 @@ We welcome feedback in **English or Chinese**. [Open the feedback forms](https:/
 - **Feature request** — a real task you want to complete and what could make it easier.
 - **User test** — what worked, where you got stuck and what you would improve first.
 
-See the [feedback guide](CONTRIBUTING.md) for details. Once a beta is available, the [user testing guide](docs/TEST_GUIDE.md) provides a few short tasks to try.
+See the [feedback guide](CONTRIBUTING.md) for details. For the current beta, follow the [hardware testing guide](docs/TEST_GUIDE.md#english) and use its feedback template.
 
 ## Community
 
